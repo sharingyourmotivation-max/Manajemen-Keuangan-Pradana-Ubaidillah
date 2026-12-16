@@ -1,0 +1,26 @@
+{
+  "name": "Data Sentral Terpadu Manajemen Keuangan Pradana Ubaidillah",
+  "short_name": "Keuangan Pradana",
+  "description": "Data Sentral Terpadu Manajemen Keuangan Pradana Ubaidillah dengan laporan resmi, tanya jawab AI, dan radar ekonomi.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#050810",
+  "theme_color": "#050810",
+  "lang": "id-ID",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
